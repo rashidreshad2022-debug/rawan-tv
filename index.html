@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fa-AF" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>تلویزیون و رادیو روان</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="طرح وبسایت تلویزیون و رادیو روان">
+<meta property="og:title" content="تلویزیون و رادیو روان">
+<meta property="og:description" content="طرح وبسایت تلویزیون و رادیو روان">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700;800&family=Vazirmatn:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Teal and coral come from the Rawan logo; black and copper from the Chahar Chawkat logo. One palette in both themes. */
+:root{--teal:#22859a;--deep:#0b3f4d;--night:#072a34;--coral:#f39184;--blush:#fbe3de;--copper:#f0a273;--kufi:"Noto Kufi Arabic","Noto Sans Arabic",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{color-scheme:dark;margin:0;background:var(--night);color:#fff;font:17px/1.8 Vazirmatn,"Noto Sans Arabic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--kufi);font-weight:800;margin:0;line-height:1.45;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,50px)}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+button,input,textarea{font:inherit;color:inherit}
+button,.btn{cursor:pointer;min-height:48px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.in{width:min(1240px,100% - 32px);margin-inline:auto}
+.band{padding-block:clamp(72px,10vw,136px);position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:8px 24px;border:0;border-radius:6px;background:var(--coral);color:var(--night);font-weight:700;text-decoration:none;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-3px);background:#ffab9f}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff90}.btn.line:hover{background:#ffffff1c}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.small{font-size:14px;line-height:1.7}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+header.solid{background:#0b3f4df2}
+header .in{display:flex;align-items:center;gap:28px;height:72px}
+header img{height:56px;width:auto}
+nav{display:flex;gap:26px;margin-inline-start:auto}
+nav a{text-decoration:none;font-weight:500;display:flex;align-items:center;min-height:44px;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--coral)}
+header .btn{min-height:44px;padding:4px 18px}
+#menu{display:none;width:48px;background:none;border:0;padding:12px}#menu svg{width:24px;stroke:#fff;stroke-width:2;display:block}
+@media(max-width:980px){#menu{display:block}header .in{gap:10px}header .btn{margin-inline-start:auto}
+nav{position:absolute;top:72px;inset-inline:0;background:var(--deep);flex-direction:column;gap:0;padding:8px 24px 20px;display:none}nav.open{display:flex}nav a{min-height:52px;font-size:19px}}
+</style>
+<header id="top"><div class="in">
+  <a href="#hero" aria-label="روان، صفحهٔ اول"><img src="img/logo.png" alt="لوگوی تلویزیون روان" width="35" height="56"></a>
+  <nav id="nav"><a href="#chawkat">چهار چوکات</a><a href="#programs">برنامه‌ها</a><a href="#radio">رادیو</a><a href="#about">دربارهٔ ما</a><a href="#team">تیم</a><a href="#social">شبکه‌ها</a><a href="#contact">تماس</a></nav>
+  <a class="btn" href="https://www.youtube.com/@RawanTV2">تماشا در یوتیوب</a>
+  <button id="menu" aria-label="فهرست" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div></header>
+
+<style>
+#hero{height:210vh;background:radial-gradient(circle at 40% 45%,#2f98ad,var(--teal) 40%,#0f5262)}
+#pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#stage{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .9s;touch-action:pan-y;cursor:grab}
+.on #stage{opacity:1}#hero .poster{position:absolute;left:29%;top:50%;height:64%;width:auto;transform:translate(-50%,-50%);transition:opacity .6s}.on .poster{opacity:0}
+.flat #stage{display:none}
+#herocopy{position:absolute;inset:0;display:flex;align-items:center;pointer-events:none}
+#herocopy .in>div{max-width:520px}#herocopy a{pointer-events:auto}
+h1{font-size:clamp(38px,5.4vw,68px);line-height:1.35}
+#herocopy p{font-size:clamp(17px,1.6vw,20px);margin:14px 0 28px;max-width:30em}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-aspect-ratio:105/100){#herocopy{align-items:flex-end;padding-bottom:26px;background:linear-gradient(#0000 52%,#06303bcc 84%)}#hero .poster{left:50%;top:36%;height:46%}#herocopy p{margin:8px 0 18px}}
+</style>
+<main>
+<section id="hero"><div id="pin">
+  <img class="poster" src="img/logo.png" alt="">
+  <canvas id="stage" role="img" aria-label="لوگوی سه‌بعدی روان که در استودیو می‌چرخد"></canvas>
+  <div id="herocopy"><div class="in"><div>
+    <h1>روان، مسیر نو</h1>
+    <p>تلویزیون و رادیوی مردم افغانستان؛ فرهنگ، گفتگو و سرگرمی به دری و پشتو.</p>
+    <div class="row"><a class="btn" href="https://www.youtube.com/watch?v=Fg6JPHTMQvQ"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>تازه‌ترین برنامه</a><a class="btn line" href="#programs">همهٔ برنامه‌ها</a></div>
+  </div></div></div>
+</div></section>
+
+<style>
+#chawkat{background:#000;height:520vh}
+#tunnel{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:900px;perspective-origin:50% 50%}
+#cam{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.fr{position:absolute;left:50%;top:50%;width:min(88vw,1180px);height:min(78vh,760px);margin:calc(min(78vh,760px)/-2) 0 0 calc(min(88vw,1180px)/-2);padding:3px;background:linear-gradient(115deg,#fff,var(--copper) 28%,#7c3f1f 52%,#fff 74%,var(--copper));clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 4px,4px 4px,4px calc(100% - 4px),calc(100% - 4px) calc(100% - 4px),calc(100% - 4px) 4px,0 4px)}
+.ft{position:absolute;left:50%;top:50%;width:min(88vw,1180px);height:min(78vh,760px);margin:calc(min(78vh,760px)/-2) 0 0 calc(min(88vw,1180px)/-2);padding:clamp(18px,2.6vw,34px);display:flex;flex-direction:column}
+.ft:nth-of-type(4n){justify-content:flex-end}.ft.low{justify-content:flex-end}.ft.end{align-items:flex-end;text-align:left}
+.ft h3{font-size:clamp(30px,5vw,58px);color:var(--copper);line-height:1.3}.ft p{font-size:clamp(16px,1.7vw,20px);max-width:26em}
+#cc{position:absolute;left:50%;top:50%;width:min(80vw,800px,84vh);transform-style:preserve-3d}
+#cc img{width:100%;mix-blend-mode:screen}
+#ccopy{position:absolute;bottom:7vh;inset-inline:16px;text-align:center;opacity:0;transition:opacity .5s}
+#ccopy p{margin-bottom:14px;font-size:19px}
+@media (prefers-reduced-motion:reduce){#chawkat{height:auto}#tunnel{height:auto;position:static;padding:80px 16px}#cam{position:static;transform:none!important;display:grid;gap:24px}.fr{display:none}.ft,#cc{position:static;margin:0 auto!important;height:auto;transform:none!important;opacity:1!important}#ccopy{position:static;opacity:1}}
+</style>
+<section id="chawkat" aria-label="برنامهٔ چهار چوکات"><div id="tunnel"><div id="cam"></div>
+  <div id="ccopy"><p>گفتگوی بی‌پرده با تمیم کاکړ</p><a class="btn" href="#guests" style="background:var(--copper)">مهمان‌ها را ببینید</a></div>
+</div></section>
+
+<style>
+#guests{background:#000;padding-top:104px}
+#guests .head{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;margin-bottom:30px}
+.find{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.find input{height:48px;width:min(260px,100%);background:#1b1512;border:1.5px solid #7c5038;border-radius:6px;padding:0 16px;font-size:16px}.find input::placeholder{color:#cbb3a5}
+.chip{background:none;border:1.5px solid #7c5038;border-radius:6px;padding:4px 16px}.chip[aria-pressed=true]{background:var(--copper);color:#1a0d06;border-color:var(--copper);font-weight:700}
+#reel{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px max(16px,(100vw - 1240px)/2) 40px;scroll-padding-inline:max(16px,(100vw - 1240px)/2);scrollbar-width:none}#reel::-webkit-scrollbar{display:none}
+.ep{flex:none;width:min(320px,76vw);aspect-ratio:3/4.3;scroll-snap-align:start;position:relative;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;overflow:hidden;border-radius:4px;background:#1a0f0a;transform:perspective(1300px) rotateY(var(--r,0deg)) translateZ(var(--z,0px));box-shadow:inset 0 0 0 1.5px #f0a27380}
+.ep img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.ep:hover img{transform:scale(1.07)}
+.ep::after{content:"";position:absolute;inset:0;background:linear-gradient(#2a120580 0,#1a0a0440 30%,#0d0502f5 78%);box-shadow:inset 0 0 0 1.5px #f0a27390;border-radius:4px}
+.ep>*:not(img){position:relative;z-index:1}
+.ep h3{font-size:31px;line-height:1.45}.ep p{line-height:1.7;margin:4px 0 14px}
+.ep .meta{display:flex;justify-content:space-between;border-top:1px solid #ffffff55;padding-top:10px;font-size:15px}
+.ep .pl{position:absolute!important;top:20px;left:20px;width:50px;height:50px;border-radius:50%;background:var(--copper);display:grid;place-items:center}.pl svg{width:20px;fill:#1a0d06;margin-left:3px}
+.arrows{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}.arrows button{width:52px;background:none;border:1.5px solid #7c5038;border-radius:6px;font-size:22px}
+#none{padding:40px 0;text-align:center}
+</style>
+<section id="guests" class="band">
+  <div class="in head"><h2>چه کسی روبه‌روی شما بنشیند؟</h2>
+    <div class="find" id="find"><input id="q" type="search" placeholder="نام مهمان…" aria-label="جستجوی نام مهمان"></div></div>
+  <div id="reel" tabindex="0" aria-label="قسمت‌های چهار چوکات"></div><p id="none" hidden>مهمانی با این نام پیدا نشد. می‌توانید <a href="#guest">پیشنهادش کنید</a>.</p>
+  <div class="in arrows"><p class="small">تعداد بیننده‌ها از یوتیوب، ۳۰ دسمبر ۲۰۲۶. عکس پوسترها نمونه است.</p><div><button id="prev" aria-label="قبلی">→</button> <button id="next" aria-label="بعدی">←</button></div></div>
+</section>
+
+<style>
+#programs{background:linear-gradient(var(--teal),#14596a)}
+#programs h2{margin-bottom:36px}
+.tvw{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;perspective:1600px}
+#tv{position:relative;transform-style:preserve-3d;transform:rotateY(var(--ry,9deg)) rotateX(var(--rx,2deg));transition:transform .5s ease-out}
+#tv .body{background:linear-gradient(150deg,#2a3a3f,#0d171a 30%,#05090a);padding:clamp(8px,1.2vw,16px);padding-bottom:clamp(24px,3vw,38px);border-radius:14px;box-shadow:inset 0 1.5px 0 #ffffff60,inset 0 -2px 4px #000,-26px 40px 60px #04202880}
+#tv .body::after{content:"RAWAN";position:absolute;bottom:0;inset-inline:0;text-align:center;font:500 clamp(10px,1.1vw,13px)/clamp(24px,3vw,38px) Vazirmatn;color:#b9c9cd}
+#tv .leg{position:absolute;top:100%;width:16%;height:clamp(16px,2.4vw,30px);background:linear-gradient(#0d171a,#25363b);clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
+#scr{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#000;display:block;text-decoration:none}
+#scr img{position:absolute;inset:-4%;width:108%;height:108%;max-width:none;object-fit:cover;transform:translate(var(--px,0),var(--py,0)) scale(1.03);transition:transform .5s ease-out}
+#scr::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#031a21a0,#0000 34%,#031a21e8)}
+#scr::after{content:"";position:absolute;inset:0;z-index:4;background:linear-gradient(115deg,#ffffff2e,#fff0 32%);pointer-events:none}
+#osd{position:absolute;z-index:2;inset:auto 0 0;padding:clamp(14px,2.6vw,34px)}#osd h3{font-size:clamp(25px,4.2vw,52px);line-height:1.35}#osd p{font-size:clamp(14px,1.5vw,18px)}
+#ch{position:absolute;z-index:2;top:4%;left:4%;font:800 clamp(26px,4vw,48px)/1 var(--kufi);color:var(--coral)}
+#bug{position:absolute!important;z-index:2;inset:5% 4% auto auto!important;height:19%!important;width:auto!important;transform:none!important}
+#noise{position:absolute;inset:0;width:100%;height:100%;z-index:3;opacity:0;image-rendering:pixelated}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.keys button{display:flex;gap:10px;align-items:center;text-align:start;background:#0b3f4d;border:0;border-radius:6px;padding:8px 14px;line-height:1.4;font-weight:500;transition:background .2s,transform .2s}
+.keys b{font-family:var(--kufi);color:var(--coral);min-width:1.4em}.keys button:hover{transform:translateX(-4px)}
+.keys [aria-pressed=true]{background:var(--coral);color:var(--night)}.keys [aria-pressed=true] b{color:var(--night)}
+@media(max-width:860px){.tvw{grid-template-columns:minmax(0,1fr);gap:52px}#osd p{display:none}}
+</style>
+<section id="programs" class="band"><div class="in">
+  <h2>کانال را عوض کنید</h2>
+  <div class="tvw"><div id="tv"><div class="body"><a id="scr" href="#"><img id="pic" alt=""><span id="ch"></span><img id="bug" src="img/logo.png" alt=""><span id="osd"><h3 id="pn"></h3><p id="pd"></p></span><canvas id="noise" width="160" height="90"></canvas></a></div><i class="leg" style="right:12%"></i><i class="leg" style="left:12%"></i></div>
+  <div class="keys" id="keys" role="group" aria-label="برنامه‌ها"></div></div>
+</div></section>
+
+<style>
+#radio{background:var(--coral);color:var(--night);overflow:clip}
+.rad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,80px);align-items:center;perspective:1400px}
+.mic{aspect-ratio:4/5;overflow:hidden;border-radius:6px;transform:rotateY(-10deg);box-shadow:34px 44px 60px #7d2e2470;max-height:620px}.mic img{width:100%;height:112%;object-fit:cover;object-position:60% 30%}
+#radio h2{margin-bottom:8px}
+.set{margin-top:26px;background:linear-gradient(165deg,#0f5262,#072a34);color:#fff;border-radius:16px;padding:clamp(18px,3vw,36px);box-shadow:inset 0 2px 0 #ffffff50,0 34px 50px #7d2e2460}
+.dialw{position:relative;height:92px;background:linear-gradient(#fbe3de,#f7c9c0);border-radius:6px;box-shadow:inset 0 6px 14px #7d2e2460;overflow:hidden;direction:ltr}
+.dialw .tick{position:absolute;bottom:0;width:2px;background:#0b3f4d}
+#needle{position:absolute;top:0;bottom:0;width:4px;background:#d9382a;box-shadow:0 0 12px #d9382a;transition:left .12s}
+#tune{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.dialw:focus-within{outline:3px solid #fff;outline-offset:3px}
+.now{display:flex;align-items:center;gap:20px;margin:22px 0;justify-content:space-between}.now h3{font-size:clamp(24px,3.4vw,38px)}
+.bars{display:flex;gap:4px;height:64px;align-items:center;flex:none}.bars i{width:5px;height:100%;border-radius:3px;background:var(--coral);transform:scaleY(.2);animation:b 1.1s infinite alternate ease-in-out}
+@keyframes b{to{transform:scaleY(1)}}
+@media(max-width:760px){.rad{grid-template-columns:minmax(0,1fr)}.mic{aspect-ratio:16/10;transform:none;box-shadow:none}.bars i:nth-child(n+9){display:none}}
+</style>
+<section id="radio" class="band"><div class="in rad">
+  <div class="mic"><img src="img/radio.jpg" alt="میکروفون و دستگاه صدا در استودیوی رادیو" loading="lazy"></div>
+  <div><h2>رادیو روان، هر جا که هستید</h2><p>عقربه را بکشید و صدای برنامه‌ها را پیدا کنید.</p>
+    <div class="set"><div class="dialw" id="dial"><span id="needle"></span><input id="tune" type="range" min="0" max="100" value="12" aria-label="موج رادیو"></div>
+      <div class="now"><div aria-live="polite"><h3 id="stn"></h3><p id="std"></p></div><div class="bars" id="bars" aria-hidden="true"></div></div>
+      <div class="row"><a class="btn" id="stl" href="#"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>شنیدن در یوتیوب</a></div>
+      <p class="small" style="margin-top:16px">نمونهٔ دیزاین: لینک پخش زندهٔ رادیو بعداً اینجا وصل می‌شود.</p></div></div>
+</div></section>
+
+<style>
+#about{background:linear-gradient(165deg,#0f5262,var(--night) 75%);overflow:clip}
+.ab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.ab .lead{font-size:clamp(19px,1.9vw,23px);line-height:1.95;margin:18px 0 26px}
+.ab dl{margin:0;display:grid;gap:0}.ab dl div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #3d7f8e}
+.ab dt{font:700 19px/1.8 var(--kufi);color:var(--coral)}.ab dd{margin:0}
+#box{--s:min(60vw,27vw + 60px,360px);height:calc(var(--s)*1.32);perspective:1300px;display:grid;place-items:center;cursor:grab;touch-action:pan-y;user-select:none}
+#cube{width:var(--s);height:var(--s);position:relative;transform-style:preserve-3d;transform:rotateX(-13deg) rotateY(-32deg)}
+#cube figure{position:absolute;inset:0;margin:0;backface-visibility:hidden;overflow:hidden;background:#072a34;box-shadow:inset 0 0 0 3px var(--coral)}
+#cube figure img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+#cube figcaption{position:absolute;inset:auto 3px 3px;padding:60px 20px 14px;background:linear-gradient(#0000,#042029f0);font:700 clamp(19px,2vw,25px)/1.6 var(--kufi)}
+#cube .lid{position:absolute;inset:0;background:linear-gradient(135deg,#ffb5a9,var(--coral));transform:rotateX(90deg) translateZ(calc(var(--s)/2));display:grid;place-items:center}
+#cube .sh{position:absolute;inset:0;background:radial-gradient(#021318d9,#0213180d 68%,#0000 70%);transform:rotateX(90deg) translateZ(calc(var(--s)*-.62)) scale(1.35)}
+@media(max-width:800px){.ab{grid-template-columns:minmax(0,1fr)}#box{order:-1;--s:min(58vw,330px)}.ab dl div{grid-template-columns:6em minmax(0,1fr)}}
+</style>
+<section id="about" class="band"><div class="in ab">
+  <div><h2>دربارهٔ روان</h2>
+    <p class="lead">روان یک رسانهٔ مدرن و مردمی است که بر اساس نیازها و آرزوهای فرهنگی جامعهٔ افغان بنیان گذاشته شده؛ پلی قابل اعتماد میان نسل امروز و جهانی که هر روز تغییر می‌کند.</p>
+    <dl><div><dt>هدف ما</dt><dd>رساندن صدای افغان‌ها از قلب افغانستان به سراسر جهان، و بازتاب هویت و ارزش‌های مردم.</dd></div>
+    <div><dt>زبان ما</dt><dd>برنامه‌ها به دو زبان ملی، دری و پشتو.</dd></div>
+    <div><dt>کار ما</dt><dd>تلویزیون روان و روان پروداکشن؛ محتوای فرهنگی، اجتماعی و سرگرمی.</dd></div>
+    <div><dt>در یوتیوب</dt><dd>از سپتمبر ۲۰۲۲.</dd></div></dl></div>
+  <div id="box" role="group" aria-label="مکعب عکس‌ها، با کشیدن می‌چرخد"><div id="cube"></div></div>
+</div></section>
+
+<style>
+#founders{background:#fff;color:var(--night)}
+.fo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center;perspective:1500px}
+.ph{position:relative;display:block;cursor:pointer}
+.ph input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;z-index:3}
+.ph:focus-within{outline:3px solid var(--teal);outline-offset:6px}
+#tamim{aspect-ratio:4/5;width:min(100%,510px);transform:rotateY(var(--fy,7deg)) rotateX(var(--fx,0deg));transform-style:preserve-3d;transition:transform .5s ease-out}
+.ph .pane{position:absolute;inset:0;background:linear-gradient(160deg,var(--teal),#0f5262);overflow:hidden;display:grid;place-content:center;justify-items:center;gap:14px;color:#fff;text-align:center;padding:20px}
+.ph .pane img.my{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#tamim .pane{box-shadow:-30px 50px 70px #0b3f4d55}
+#tamim .pane>.mk{height:210px;width:auto}
+#tamim::before,#tamim::after{content:"";position:absolute;width:52%;height:46%;border:2px solid var(--coral);transform:translateZ(60px);z-index:2;pointer-events:none}
+#tamim::before{top:-22px;right:-22px;border-left:0;border-bottom:0}#tamim::after{bottom:-22px;left:-22px;border-right:0;border-top:0}
+.pick{background:#fff;color:var(--deep);border-radius:6px;padding:8px 18px;font-weight:700}
+.fo h2{margin-bottom:4px}.fo .role{font-size:20px;color:#17697b;font-weight:700;margin-bottom:22px}
+.fo blockquote{margin:0 0 26px;font-size:clamp(18px,1.7vw,21px);line-height:1.95}
+.pamir{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:center;margin-top:34px;padding-top:30px;border-top:2px solid var(--blush)}
+#pamir{aspect-ratio:1}#pamir .pane{padding:8px;gap:2px}.pamir h3{font-size:24px}
+#founders .btn{background:var(--deep);color:#fff}
+@media(max-width:760px){.fo{grid-template-columns:minmax(0,1fr);gap:56px}#tamim{width:88%;margin:auto}}
+</style>
+<section id="founders" class="band"><div class="in fo">
+  <label class="ph" id="tamim"><input type="file" accept="image/*" id="f-tamim" data-k="tamim" aria-label="انتخاب عکس تمیم کاکړ"><span class="pane"><img class="mk" src="img/logo.png" alt=""><b>جای عکس تمیم کاکړ</b><span class="pick">انتخاب عکس</span></span></label>
+  <div><h2>تمیم کاکړ</h2><p class="role">مؤسس تلویزیون و رادیو روان، گردانندهٔ چهار چوکات</p>
+    <blockquote>با بیش از بیست سال تجربهٔ مسلکی در رادیو و تلویزیون، افتخار داریم یک رسانهٔ مدرن و مردمی را راه‌اندازی کنیم؛ رسانه‌ای که هویت، صدا و ارزش‌های مردم ما را بازتاب دهد.</blockquote>
+    <a class="btn" href="https://www.youtube.com/watch?v=2QVpXS4NmvQ"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>قصهٔ خودش، با اجمل حقیقی</a>
+    <div class="pamir"><label class="ph" id="pamir"><input type="file" accept="image/*" id="f-pamir" data-k="pamir" aria-label="انتخاب عکس پامیر کاکړ"><span class="pane"><span class="small">انتخاب عکس</span></span></label>
+      <div><h3>پامیر کاکړ</h3><p>هم‌مؤسس روان</p><a class="small" href="https://instagram.com/pamir_kakar1">انستاگرام پامیر</a></div></div></div>
+</div></section>
+
+<style>
+#team{background:var(--blush);color:var(--night)}
+#team .in>p{max-width:36em;margin:10px 0 34px}
+.crew{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:250px;gap:14px;perspective:1400px}
+.crew .ph{overflow:hidden;border-radius:4px;transition:transform .5s,box-shadow .5s;transform-style:preserve-3d}
+.crew .ph:nth-child(1){grid-column:span 2;grid-row:span 2}.crew .ph:nth-child(4){grid-row:span 1}.crew .ph:nth-child(6){grid-column:span 2}
+.crew .ph:hover{transform:translateZ(46px) rotateX(3deg) rotateY(-4deg);box-shadow:0 30px 44px #7d2e2455}
+.crew .ph>img{width:100%;height:100%;object-fit:cover}
+.crew span{position:absolute;inset:auto 0 0;padding:44px 18px 12px;color:#fff;background:linear-gradient(#0000,#042029e6);line-height:1.5}.crew b{display:block;font:700 20px/1.6 var(--kufi)}
+@media(max-width:860px){.crew{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.crew b{font-size:17px}.crew span{padding:36px 12px 8px;font-size:15px}}
+</style>
+<section id="team" class="band"><div class="in"><h2>پشت هر قسمت، یک تیم است</h2>
+  <p>عکس‌ها فعلاً نمونه‌اند. روی هر کدام بزنید و عکس همکار خود را بگذارید تا جایش را ببینید.</p>
+  <div class="crew" id="crew"></div></div></section>
+
+<style>
+#world{background:linear-gradient(#0b3f4d40,#0b3f4d 96%),url(img/bandeamir.jpg) center 60%/cover;padding-block:clamp(110px,16vw,220px) 60px}
+#world h2{max-width:15em;text-shadow:0 2px 24px #0b3f4d}
+.clk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:54px}
+.clk div{text-align:center}.clk svg{width:min(150px,100%);display:block;margin:0 auto 10px;filter:drop-shadow(0 16px 16px #04202880)}
+.clk b{display:block;font:700 20px/1.6 var(--kufi)}
+@media(max-width:760px){.clk{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 10px}.clk div{grid-column:span 2}.clk div:nth-child(4){grid-column:2/span 2}.clk svg{width:92px}.clk b{font-size:17px}}
+</style>
+<section id="world"><div class="in"><h2>از قلب افغانستان تا سراسر جهان، همین حالا ساعت چند است؟</h2><div class="clk" id="clk"></div></div></section>
+
+<style>
+#guest{background:var(--deep)}
+.gu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);align-items:start}
+.gu p{margin-top:12px;max-width:30em}
+form{display:grid;gap:16px}label.f{display:grid;gap:6px;font-weight:700}
+form input,form textarea{font-weight:400;font-size:17px;background:#072a34;border:1.5px solid #5fa9b8;border-radius:6px;padding:11px 16px;width:100%}form textarea{min-height:110px;resize:vertical}
+#msg{white-space:pre-wrap;background:var(--blush);color:var(--night);border-radius:6px;padding:20px;max-width:none}
+@media(max-width:760px){.gu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="guest" class="band"><div class="in gu"><div><h2>مهمان بعدی را شما بگویید</h2><p>نام کسی را بنویسید که می‌خواهید قصه‌اش را در چهار چوکات بشنوید. متن پیام آماده می‌شود؛ آن را در فیسبوک روان بفرستید.</p></div>
+  <form id="gf"><label class="f">مهمان پیشنهادی<input id="g-guest" required maxlength="80"></label><label class="f">از او چه بپرسیم؟<textarea id="g-ask" required maxlength="400"></textarea></label><label class="f">نام و شهر شما<input id="g-me" maxlength="80"></label>
+    <button class="btn">پیام را آماده کن</button><div id="out" hidden aria-live="polite"><p id="msg"></p><div class="row" style="margin-top:14px"><button class="btn" type="button" id="copy">کاپی پیام</button><a class="btn line" href="https://www.facebook.com/profile.php?id=100050216811405">رفتن به فیسبوک</a></div></div></form></div></section>
+<style>
+#social{overflow:clip;background:linear-gradient(180deg,#2a93a9,var(--teal))}
+#social .in>p{margin:8px 0 44px;max-width:34em}
+.bricks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:34px 30px;perspective:2200px;padding-inline:clamp(4px,2.6vw,40px)}
+.br{grid-column:span 2;position:relative;text-decoration:none;display:flex;flex-direction:column;gap:2px;padding:26px 24px 22px;min-height:220px;background:var(--c,#0b3f4d);color:var(--t,#fff);transform-style:preserve-3d;transform:rotateX(9deg) rotateY(10deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.br:nth-child(-n+2){grid-column:span 3}
+.br::before,.br::after{content:"";position:absolute;background:var(--e,#062a34)}
+.br::before{top:0;bottom:0;right:100%;right:auto;left:0;width:30px;transform-origin:0 50%;transform:rotateY(90deg)}
+.br::after{left:0;right:0;bottom:0;height:30px;transform-origin:50% 100%;transform:rotateX(90deg);filter:brightness(.75)}
+.br:hover,.br:focus-visible{transform:rotateX(0) rotateY(0) translateZ(50px)}
+.br svg{width:52px;height:52px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;margin-bottom:auto}
+.br b{font:800 clamp(20px,2.2vw,29px)/1.6 var(--kufi);margin-top:18px}
+@media(max-width:760px){.bricks{grid-template-columns:minmax(0,1fr);gap:26px}.br,.br:nth-child(-n+2){grid-column:auto;min-height:0;display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:18px;align-items:center;padding:20px}.br svg{grid-row:span 2;margin:0}.br b{margin:0}.br{transform:rotateX(6deg) rotateY(7deg)}}
+</style>
+<section id="social" class="band"><div class="in"><h2>روان را دنبال کنید</h2><p>قسمت‌های کامل در یوتیوب، کلیپ‌های کوتاه در فیسبوک.</p><div class="bricks" id="bricks"></div></div></section>
+
+<style>
+#contact{background:#fff;color:var(--night)}
+#contact .gu p{max-width:32em}
+.way{margin:30px 0 0;display:grid}.way div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:14px;padding:15px 0;border-top:2px solid var(--blush)}.way dt{font:700 18px/1.8 var(--kufi)}.way dd{margin:0}.way a{color:#17697b;font-weight:700}.way .wait{color:#5b6f75}
+#cf{background:var(--blush);padding:clamp(20px,3vw,38px);box-shadow:-18px 18px 0 var(--coral);margin-bottom:18px}
+#cf input,#cf textarea{background:#fff;border-color:#a9695f;color:var(--night)}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}legend{font-weight:700;margin-bottom:6px;padding:0}
+.opt{position:relative}.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.opt span{display:flex;align-items:center;min-height:44px;padding:4px 16px;border:1.5px solid #a9695f;border-radius:6px;background:#fff}.opt input:checked+span{background:var(--deep);border-color:var(--deep);color:#fff;font-weight:700}.opt input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+#cf .btn{background:var(--deep);color:#fff}#cf .btn.line{background:none;color:var(--deep);box-shadow:inset 0 0 0 1.5px var(--deep)}
+#cmsg{white-space:pre-wrap;background:#fff;padding:18px;border-radius:6px;margin:0}
+@media(max-width:760px){#cf{box-shadow:-8px 12px 0 var(--coral)}}
+</style>
+<section id="contact" class="band"><div class="in gu"><div><h2>با ما در تماس شوید</h2><p>برای همکاری، اعلان، فرستادن خبر یا نظر، پیام‌تان را بنویسید. متن آماده می‌شود تا در فیسبوک روان بفرستید.</p>
+  <dl class="way"><div><dt>فیسبوک</dt><dd><a href="https://www.facebook.com/profile.php?id=100050216811405">تلویزیون روان</a></dd></div>
+  <div><dt>ایمیل</dt><dd class="wait">بعداً علاوه می‌شود</dd></div><div><dt>تلفن، واتساپ</dt><dd class="wait">بعداً علاوه می‌شود</dd></div><div><dt>آدرس استودیو</dt><dd class="wait">بعداً علاوه می‌شود</dd></div></dl></div>
+  <form id="cf"><fieldset id="topics"><legend>موضوع</legend></fieldset>
+    <label class="f">نام شما<input id="c-name" required maxlength="80" autocomplete="name"></label><label class="f">ایمیل یا شمارهٔ شما<input id="c-reply" required maxlength="120"></label><label class="f">پیام<textarea id="c-text" required maxlength="1200"></textarea></label>
+    <button class="btn">پیام را آماده کن</button><div id="cout" hidden aria-live="polite"><p id="cmsg"></p><div class="row" style="margin-top:14px"><button class="btn" type="button" id="ccopybtn">کاپی پیام</button><a class="btn line" href="https://www.facebook.com/profile.php?id=100050216811405">رفتن به فیسبوک</a></div></div></form></div></section>
+</main>
+
+<style>
+footer{background:var(--night);padding-block:60px 40px}
+footer .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:30px 56px;align-items:center}
+footer .lg{height:170px;width:auto}
+.num{display:flex;flex-wrap:wrap;gap:18px 44px}.num b{display:block;font:800 clamp(26px,3vw,38px)/1.4 var(--kufi);color:var(--coral)}
+footer .small{grid-column:1/-1;border-top:1px solid #2b6675;padding-top:20px}
+.soc{display:grid}.soc a{min-height:44px;display:flex;align-items:center}
+@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}footer .lg{height:130px}}
+</style>
+<footer><div class="in"><img class="lg" src="img/logo.png" alt="تلویزیون روان">
+  <div class="num"><div><b>۲٬۰۸۴٬۱۲۲</b>بازدید در یوتیوب</div><div><b>۱۸ هزار</b>دنبال‌کننده در فیسبوک</div><div><b>۱۴٫۱ هزار</b>مشترک یوتیوب</div><div><b>۱۵۸</b>ویدیو</div></div>
+<div class="soc"><a href="#about">دربارهٔ ما</a><a href="#programs">برنامه‌ها</a><a href="#guest">پیشنهاد مهمان</a><a href="#social">شبکه‌های اجتماعی</a><a href="#contact">تماس</a></div>
+  <p class="small">روان تلویزیون و روان پروداکشن. ارقام از یوتیوب و فیسبوک، ۳۰ دسمبر ۲۰۲۶. عکس‌های نمونه از Pexels.</p></div></footer>
+
+<script src="logo3d.js"></script>
+<script src="hero.js"></script>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
