@@ -78,9 +78,11 @@ $('keys').innerHTML = P.map((p, i) => `<button data-i="${i}"><b>${fa(i + 1)}</b>
 const chan = i => { const p = P[i]; $('pic').src = `img/${p[2]}.jpg`; $('pn').textContent = p[0]; $('pd').textContent = p[1]; $('ch').textContent = fa(String(i + 1).padStart(2, '0')); $('scr').href = p[3]; $('scr').setAttribute('aria-label', p[0] + '، تماشا در یوتیوب'); for (const b of $('keys').children) b.setAttribute('aria-pressed', +b.dataset.i === i); };
 $('keys').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (!still) { snow = 16; nz.style.opacity = 1; hiss(); } chan(+b.dataset.i); };
 chan(0);
-const lean = (box, el, f) => { if (still) return; box.addEventListener('pointermove', e => { const r = box.getBoundingClientRect(); f(el.style, (e.clientX - r.left) / r.width - .5, (e.clientY - r.top) / r.height - .5); }, { passive: true }); };
+const lean = (box, el, f) => { if (still) return; box.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = box.getBoundingClientRect(); f(el.style, (e.clientX - r.left) / r.width - .5, (e.clientY - r.top) / r.height - .5); }, { passive: true }); };
 lean($('programs'), $('tv'), (s, x, y) => { s.setProperty('--ry', x * 22 + 'deg'); s.setProperty('--rx', -y * 9 + 'deg'); s.setProperty('--px', -x * 5 + '%'); s.setProperty('--py', -y * 4 + '%'); });
 lean($('founders'), $('tamim'), (s, x, y) => { s.setProperty('--fy', x * 20 + 'deg'); s.setProperty('--fx', -y * 9 + 'deg'); });
+/* touch screens have no pointer to follow, so the TV and the founder panel turn as the page scrolls past */
+const sway = () => { if (still || !matchMedia('(hover:none)').matches) return; for (const [i, p, q] of [['tv', '--ry', '--rx'], ['tamim', '--fy', '--fx']]) { const r = $(i).getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) continue; const k = Math.max(-1, Math.min(1, (r.top + r.height / 2) / innerHeight * 2 - 1)); $(i).style.setProperty(p, 8 + k * 12 + 'deg'); $(i).style.setProperty(q, k * 4 + 'deg'); } };
 
 /* radio */
 const S = [['چهار چوکات', 'گفتگوهای بلند', P[0][3]], ['سبد ترانه', 'موسیقی', P[7][3]], ['یارانه', 'با هنرمندان', P[1][3]], ['ستاره‌های درخشان', 'چهره‌ها', P[4][3]], ['راه نور', 'موضوعات دینی', P[9][3]]];
@@ -134,6 +136,6 @@ const form = (f, out, msg, cp, text) => {
 form('gf', 'out', 'msg', 'copy', () => `سلام به تیم روان!\nبرای چهار چوکات این مهمان را پیشنهاد می‌کنم: ${val('g-guest')}\nلطفاً از او بپرسید: ${val('g-ask')}${val('g-me') ? '\nبا احترام، ' + val('g-me') : ''}`);
 form('cf', 'cout', 'cmsg', 'ccopybtn', () => `سلام به تیم روان!\nموضوع: ${document.querySelector('[name=topic]:checked').value}\n${val('c-text')}\n\n${val('c-name')}\nراه تماس: ${val('c-reply')}`);
 
-const onS = () => { if (!$('nav').classList.contains('open')) solid(); tunnel(); };
+const onS = () => { if (!$('nav').classList.contains('open')) solid(); tunnel(); sway(); };
 addEventListener('scroll', () => requestAnimationFrame(onS), { passive: true }); addEventListener('resize', () => { onS(); tilt3(); }); onS();
 }
